@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 125｜Naïve Crayon Whitespace: redraws the key subject of a photo as a naive, childlike crayon and oil-pastel drawing with loose, rough, broken outlines, simplified proportions and visible paper gaps, grain and scuffs, in 2–4 soft natural colours from the photo on warm off-white paper plus one bright orange, coral, warm red or yellow accent, set as a small stamp-like figure in large whitespace with a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-125 or asks for crayon, oil pastel, naive picture-book illustration from a photo.",
-  "short_description": "蜡笔童趣留白志：用稚拙的蜡笔油画棒笔触，把照片画成带一抹亮色的绘本小图",
+  "short_description": "歪斜手写字·油画棒干擦·桌上台历：用稚拙的蜡笔油画棒笔触，把照片画成带一抹亮色的绘本小图",
   "zh-CN": {
-    "name": "蜡笔童趣留白志",
+    "name": "歪斜手写字·油画棒干擦·桌上台历",
+    "old_name": "蜡笔童趣留白志",
+    "open": "涂色时故意留着空隙，每块蜡笔底下都透出米白纸点。旁边斜写几行英文，再划一道短横线。",
+    "points": [
+      {
+        "title": "夹克和花束隔空对上",
+        "text": "玄关那张，原照里棕墙连着衣架和长椅。画里把墙留成白纸，上下隔开了。偏偏夹克和花束都涂了亮橙。高处的和低处的斜着对上，两截又连回一处。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "越野车轮胎没封口",
+        "text": "粗黑蜡笔线本来画得毛糙，越野车那张的车头竖格栅却很齐整。画到轮胎，边线突然断了口，散成几笔黑道子。方正车身在这儿破了边，铁家伙就不显死板了。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "从原图抽两到四种低饱和色，亮色只留一处。杂景裁干净，留出大半张纸底。颜色少、纸面又空，蜡笔颗粒才显眼，画面也不会糊脏。",
+    "trick_prompt": "米白粗纹纸油画棒稚拙手绘，裁掉杂景留大半空白；粗干笔勾线，涂色透纸纹，低饱和色配一处亮色，空白处斜写短句。",
+    "when": "背景杂但物件清楚的生活照：一壶茶、一盆绿植，或海边的咖啡杯。",
     "tagline": "用稚拙的蜡笔和油画棒，把照片的主体画成一枚带亮色点睛的绘本小图。",
     "look": "主体被画成孩子气的蜡笔、油画棒手绘：轮廓线松散、粗粝、时断时续，比例和透视都简化了，但一眼能认出是谁。纸面上看得到蜡笔涂不满的空隙、颗粒、摩擦和刮蹭。颜色从照片里取 2–4 种，在温暖米白纸色上配浅蓝、草绿、土黄、灰绿等柔和自然色，再用一处橙色、珊瑚色或亮黄点睛。主体像一枚小章印，周围是大片留白，配几个字词或短句，语种不限。",
     "traits": [
