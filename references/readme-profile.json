@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 125｜Naïve Crayon Whitespace: redraws the key subject of a photo as a naive, childlike crayon and oil-pastel drawing with loose, rough, broken outlines, simplified proportions and visible paper gaps, grain and scuffs, in 2–4 soft natural colours from the photo on warm off-white paper plus one bright orange, coral, warm red or yellow accent, set as a small stamp-like figure in large whitespace with a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-125 or asks for crayon, oil pastel, naive picture-book illustration from a photo.",
+  "skill_description": "XXD Panel 125｜Crooked Handwriting · Dry Oil Pastel · Desk Calendar: redraws the key subject of a photo as a naive, childlike crayon and oil-pastel drawing with loose, rough, broken outlines, simplified proportions and visible paper gaps, grain and scuffs, in 2–4 soft natural colours from the photo on warm off-white paper plus one bright orange, coral, warm red or yellow accent, set as a small stamp-like figure in large whitespace with a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-125 or asks for crayon, oil pastel, naive picture-book illustration from a photo. Formerly Naïve Crayon Whitespace.",
   "short_description": "歪斜手写字·油画棒干擦·桌上台历：用稚拙的蜡笔油画棒笔触，把照片画成带一抹亮色的绘本小图",
   "zh-CN": {
     "name": "歪斜手写字·油画棒干擦·桌上台历",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Naïve Crayon Whitespace",
+    "name": "Crooked Handwriting · Dry Oil Pastel · Desk Calendar",
+    "old_name": "Naïve Crayon Whitespace",
+    "open": "Leave little gaps as you colour, so the warm off-white paper shows through each patch of pastel. Add a few lines of slanted English nearby, then draw a short dash.",
+    "points": [
+      {
+        "title": "Jacket and flowers meet across the gap",
+        "text": "The entryway scene: in the photo, the brown wall runs behind a coat rack and a bench. In the drawing, the wall becomes paper, leaving a band of blank paper between the upper and lower parts. Yet the jacket and the flowers are both bright orange. The jacket above and the bouquet below meet along a diagonal, linking the two halves across the space.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "The off-road tyre breaks open",
+        "text": "The rough black crayon lines could have made the off-road vehicle scene look messy, but the grille at the front is neatly drawn. Then the tyre's outline suddenly breaks, scattering into a few black strokes. That break gives the boxy vehicle an open edge, so the machine feels less rigid.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Pick two to four muted colours from the source image, then save one bright colour for a single accent. Crop away the clutter and leave most of the paper open. With a small palette and plenty of space, the crayon grain stands out and the picture stays clean.",
+    "trick_prompt": "Naïve oil pastel drawing on warm off-white, rough-textured paper. Crop away background clutter and leave most of the page blank. Use loose, rough contour lines and uneven colour that lets the paper grain show through. Choose a muted palette with one bright accent. Add a short phrase at an angle in the empty space.",
+    "when": "Everyday photos with a busy background but a clear subject: a teapot, a potted plant, or a coffee cup by the sea.",
     "tagline": "Draws your photo's subject in childlike crayon and oil pastel, like a small picture-book stamp with one bright accent.",
     "look": "The subject is drawn in a childlike crayon and oil-pastel hand: loose, rough, broken outlines and simplified proportions and perspective, yet still clearly recognisable. You can see the paper showing through the crayon, plus grain, friction and scuffs. Two to four colours come from the photo, set on warm off-white paper as soft natural tones such as pale blue, grass green, ochre and sage, with a single brighter spot of orange, coral, warm red or yellow. The subject sits like a small stamp in wide empty space, with a few words or a short phrase in any language.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "クレヨン童画の余白",
-    "tagline": "素朴なクレヨンとオイルパステルで、写真の主役を明るい差し色のある絵本の小さな絵にします。",
+    "name": "歪んだ手書き・オイルパステルのかすれ塗り・卓上カレンダー",
+    "old_name": "クレヨン童画の余白",
+    "open": "色を塗るとき、あえて隙間を残します。クレヨンの下から、生成りの紙の粒がのぞきます。脇には英語を斜めに数行書き、短い横線を1本引きます。",
+    "points": [
+      {
+        "title": "ジャケットと花束が斜めに呼応",
+        "text": "玄関の絵では、元の写真で茶色の壁がハンガーラックとベンチにつながっています。絵では壁を生成りの紙のまま残し、上下を分けています。それでも、ジャケットと花束にはどちらも明るいオレンジ色が使われています。高い位置と低い位置で斜めに呼応し、離れた2つがひと続きに見えます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "オフロード車のタイヤの輪郭に切れ目",
+        "text": "オフロード車の絵では、黒いオイルパステルの線はもともとざらついていますが、フロントの縦型グリルはきちんとそろっています。タイヤを描くところで輪郭がふっと途切れ、黒い線が数本の黒い筋に散っていきます。角ばった車体の縁がここで崩れるので、無骨な車も堅苦しく見えません。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "元の写真から低彩度の色を2〜4色選び、明るい色は1か所だけにします。雑多な背景をすっきり切り取り、紙の大半を余白に。色数を絞って紙面を空けると、クレヨンの粒が目立ち、画面もごちゃつきません。",
+    "trick_prompt": "生成りのざらついた紙に、オイルパステルで素朴な手描き風。雑多な背景を切り取り、紙の大半を余白にする。太くかすれた線で輪郭を描き、紙目が透けるように塗る。彩度を抑えた色に明るい色を1か所だけ添え、余白に短いフレーズを斜め書きする。",
+    "when": "背景が雑然としていても、物がはっきり写っている暮らしの写真に向いています。急須や鉢植え、海辺のコーヒーカップなど。",
+    "tagline": "クレヨンとオイルパステルで写真の主役を素朴に描き、明るい差し色が映える絵本の小さな挿絵にします。",
     "look": "主役を子どもが描いたようなクレヨンとオイルパステルの絵にします。輪郭線はゆるく、ざらつき、ところどころ途切れ、比率や遠近も簡略化しますが、何を描いたかはひと目でわかります。紙には塗り残しのすき間、粒子、こすれ、ひっかき跡が見えます。色は写真から 2〜4 色を取り、温かい生成りの紙に淡い青、草色、黄土、灰緑などの柔らかな自然色を置き、オレンジ、コーラル、明るい黄色などを一か所だけ効かせます。主役は小さなスタンプのように置かれ、周りは大きな余白。単語か短い一言を添え、言語は自由です。",
     "traits": [
       "クレヨンとオイルパステル",
-      "紙のすき間の粒子",
-      "ざらついた途切れ線",
+      "紙目の粒",
+      "かすれた途切れ線",
       "素朴な形",
-      "ひとつの明るい差し色",
-      "絵本の余白"
+      "明るい差し色を一点",
+      "絵本のような余白"
     ],
     "good": [
       "形がわかりやすい一つの主役：犬、小さな車、りんご、帽子",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "소박한 크레용의 여백",
-    "tagline": "서툰 크레용과 오일 파스텔로 사진의 주인공을 밝은 포인트 색 하나가 있는 그림책 속 작은 그림으로 그립니다.",
+    "name": "삐뚤빼뚤 손글씨 · 오일 파스텔 드라이 터치 · 탁상 달력",
+    "old_name": "소박한 크레용의 여백",
+    "open": "색을 칠할 때 일부러 빈틈을 남겨요. 크레용으로 칠한 곳마다 미색 종이 결이 비쳐요. 옆에는 영어 몇 줄을 비스듬히 쓰고 짧은 가로선을 하나 그어요.",
+    "points": [
+      {
+        "title": "재킷과 꽃다발이 비스듬히 이어져요",
+        "text": "현관 장면 그림이에요. 원본 사진에서는 갈색 벽이 옷걸이와 긴 의자까지 이어져요. 그림에서는 벽을 미색 종이 바탕으로 남겨 두었어요. 그런데 재킷과 꽃다발은 둘 다 밝은 주황색으로 칠했어요. 위쪽 재킷과 아래쪽 꽃다발이 비스듬한 선을 이루며 서로 이어져 보여요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "오프로드 차 타이어 선이 끊긴 곳",
+        "text": "오프로드 차 그림이에요. 굵은 검은 크레용 선은 원래 거칠지만, 차 앞쪽 세로 그릴은 또렷하게 그려져 있어요. 타이어 가장자리 선은 갑자기 끊어지고 검은 선 몇 개로 흩어져요. 각진 차체의 선이 여기서 끊기니, 쇳덩이 같은 차가 덜 딱딱해 보여요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "원본에서 채도가 낮은 색을 두 가지에서 네 가지 골라 쓰고, 선명한 색은 한 곳에만 남겨요. 복잡한 배경은 깔끔하게 잘라 내고 종이 바탕을 절반 넘게 비워 둬요. 색이 적고 종이 바탕이 넓게 드러나니 크레용의 입자감이 더 잘 드러나고, 그림도 탁해지지 않아요.",
+    "trick_prompt": "미색의 거친 종이에 오일 파스텔로 소박하게 손으로 그린 그림, 복잡한 배경은 잘라 내고 절반 넘게 빈 공간으로 남기기; 굵고 마른 선으로 윤곽 그리기, 종이 결이 비치도록 색칠하기, 채도가 낮은 색을 두 가지에서 네 가지 사용하고 선명한 색은 한 곳에만 남기기, 빈 곳에 짧은 문구를 비스듬히 쓰기.",
+    "when": "배경은 복잡해도 물건은 또렷한 생활 사진에 잘 맞아요. 찻주전자나 화분, 바닷가의 커피잔 같은 장면이에요.",
+    "tagline": "소박한 크레용과 오일 파스텔로 사진 속 주인공을 그려, 선명한 색 하나로 포인트를 준 작은 그림책 그림을 만들어요.",
     "look": "주인공을 아이가 그린 듯한 크레용, 오일 파스텔 그림으로 바꿉니다. 윤곽선은 느슨하고 거칠며 군데군데 끊기고, 비율과 원근도 단순해지지만 무엇인지는 한눈에 알아볼 수 있습니다. 종이에는 크레용이 덜 칠해진 틈, 입자, 마찰과 긁힌 자국이 보입니다. 색은 사진에서 2~4가지를 골라 따뜻한 미색 종이 위에 연한 파랑, 풀색, 황토, 회녹색 같은 부드러운 자연색으로 두고, 주황, 코랄, 밝은 노랑 중 한 곳만 선명하게 찍습니다. 주인공은 작은 도장처럼 놓이고 주변은 넓은 여백이며, 단어나 짧은 문장을 언어 제한 없이 곁들입니다.",
     "traits": [
       "크레용과 오일 파스텔",
-      "종이 틈 입자",
-      "거친 끊긴 선",
+      "종이 결이 비치는 질감",
+      "거칠고 끊긴 선",
       "소박한 형태",
-      "밝은 포인트 색 하나",
-      "그림책 여백"
+      "선명한 색 하나로 포인트",
+      "그림책 같은 여백"
     ],
     "good": [
       "형태를 알아보기 쉬운 하나의 주인공: 강아지, 작은 자동차, 사과, 모자",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "فراغ الكرايون العفوي",
-    "tagline": "يرسم العنصر الرئيسي في صورتك بأقلام الكرايون والباستيل الزيتي بأسلوب طفولي، كختم صغير في كتاب مصوّر مع لمسة لون زاهية.",
+    "name": "كتابة يدوية معوجّة · فرك جاف بالباستيل الزيتي · تقويم مكتب",
+    "old_name": "فراغ الكرايون العفوي",
+    "open": "اترك فراغات صغيرة عمداً أثناء التلوين، فتظهر نقاط الورق العاجي تحت كل بقعة من الباستيل الزيتي. اكتب بجانبها بضعة أسطر بالإنجليزية بخط مائل، ثم أضف خطاً قصيراً.",
+    "points": [
+      {
+        "title": "السترة والزهور تتقابلان عبر الفراغ",
+        "text": "في مشهد المدخل، يمتد الجدار البني في الصورة الأصلية خلف علاقة الملابس والمقعد الطويل. في الرسم صار الجدار ورقاً أبيض، ففصل بين علاقة الملابس والمقعد. ومع ذلك، لُوّنت السترة بدرجة برتقالية دافئة، وباقة الزهور ببرتقالي ساطع. تتقابل السترة والباقة على محور مائل، واحدة في الأعلى والأخرى في الأسفل، ثم تعيدان وصل عناصر المشهد.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "خط إطار العجلة منقطع",
+        "text": "في مشهد السيارة ذات الدفع الرباعي، الخطوط السوداء السميكة مرسومة بالباستيل، وخشنة الملمس، لكن قضبان الشبك الأمامية منتظمة. عند العجلة، ينقطع الخط فجأة ويتناثر إلى بضع ضربات سوداء. هذا الانقطاع يكسر حافة هيكل السيارة المستقيم، فلا يبدو الجسم المعدني جامداً.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "استخرج من الصورة الأصلية من لونين إلى أربعة ألوان منخفضة التشبع، واترك لوناً زاهياً واحداً فقط. اقتطع الخلفية المزدحمة واترك معظم الورقة ظاهراً. حين تقل الألوان وتتسع مساحة الورق، تبرز حبيبات الباستيل ولا يبدو الرسم موحلاً.",
+    "trick_prompt": "رسم يدوي طفولي بالباستيل الزيتي على ورق عاجي خشن، اقتطع الخلفية المزدحمة واترك معظم الورقة فارغاً؛ خطوط خارجية سميكة بلمسات جافة، ألوان تكشف نسيج الورق، ألوان منخفضة التشبع مع لون زاهٍ واحد، واكتب عبارة قصيرة مائلة في المساحة الفارغة.",
+    "when": "صور يومية يكون فيها المشهد مزدحماً لكن الغرض واضحاً: إبريق شاي، أو نبتة خضراء في أصيص، أو فنجان قهوة على شاطئ.",
+    "tagline": "يرسم العنصر الرئيسي في الصورة بأقلام الشمع والباستيل الزيتي بأسلوب طفولي، كرسمة صغيرة بأسلوب الكتب المصوّرة تبرزها لمسة بلون زاهٍ واحد.",
     "look": "يُرسم العنصر بيد طفولية بالكرايون والباستيل الزيتي: خطوط خارجية فضفاضة وخشنة ومتقطعة، ونِسب ومنظور مبسّطان، لكن العنصر يبقى معروفاً من النظرة الأولى. يظهر الورق من بين ضربات الكرايون مع الحبيبات وأثر الاحتكاك والخدوش. تُؤخذ من الصورة اثنان إلى أربعة ألوان وتوضع على ورق أبيض مائل إلى الكريمي بدرجات طبيعية ناعمة كالأزرق الفاتح والأخضر العشبي والأصفر الترابي والأخضر الرمادي، مع بقعة واحدة أكثر إشراقاً بالبرتقالي أو المرجاني أو الأحمر الدافئ أو الأصفر. يجلس العنصر كختم صغير وسط فراغ واسع، مع كلمات قليلة أو عبارة قصيرة بأي لغة.",
     "traits": [
-      "كرايون وباستيل زيتي",
-      "حبيبات بين ضربات اللون",
+      "أقلام الشمع والباستيل الزيتي",
+      "حبيبات الورق الظاهرة بين ضربات اللون",
       "خطوط خشنة متقطعة",
-      "أشكال عفوية",
-      "لمسة لون زاهية واحدة",
-      "فراغ كتاب مصوّر"
+      "أشكال مرسومة ببساطة طفولية",
+      "لمسة بلون زاهٍ واحد",
+      "مساحات بيضاء واسعة كما في رسوم الكتب المصوّرة"
     ],
     "good": [
       "عنصر واحد بشكل سهل القراءة: كلب، سيارة صغيرة، تفاحة، قبعة",

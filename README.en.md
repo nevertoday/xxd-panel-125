@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 125｜Naïve Crayon Whitespace
+# XXD Panel 125｜Crooked Handwriting · Dry Oil Pastel · Desk Calendar
 
 **Draws your photo's subject in childlike crayon and oil pastel, like a small picture-book stamp with one bright accent.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Leave little gaps as you colour, so the warm off-white paper shows through each patch of pastel. Add a few lines of slanted English nearby, then draw a short dash.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Jacket and flowers meet across the gap"><br><strong>Jacket and flowers meet across the gap</strong><br>The entryway scene: in the photo, the brown wall runs behind a coat rack and a bench. In the drawing, the wall becomes paper, leaving a band of blank paper between the upper and lower parts. Yet the jacket and the flowers are both bright orange. The jacket above and the bouquet below meet along a diagonal, linking the two halves across the space.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The off-road tyre breaks open"><br><strong>The off-road tyre breaks open</strong><br>The rough black crayon lines could have made the off-road vehicle scene look messy, but the grille at the front is neatly drawn. Then the tyre's outline suddenly breaks, scattering into a few black strokes. That break gives the boxy vehicle an open edge, so the machine feels less rigid.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Pick two to four muted colours from the source image, then save one bright colour for a single accent. Crop away the clutter and leave most of the paper open. With a small palette and plenty of space, the crayon grain stands out and the picture stays clean.
+
+Copy this line:
+
+> Naïve oil pastel drawing on warm off-white, rough-textured paper. Crop away background clutter and leave most of the page blank. Use loose, rough contour lines and uneven colour that lets the paper grain show through. Choose a muted palette with one bright accent. Add a short phrase at an angle in the empty space.
+
+**When to use it:** Everyday photos with a busy background but a clear subject: a teapot, a potted plant, or a coffee cup by the sea.
+
+**Formerly:** Naïve Crayon Whitespace<br>**Keywords:** Crayon and oil pastel · Paper-gap grain · Rough broken lines · Naive shapes · One bright accent · Picture-book whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 125 prompt.
 
-- **What it looks like:** The subject is drawn in a childlike crayon and oil-pastel hand: loose, rough, broken outlines and simplified proportions and perspective, yet still clearly recognisable. You can see the paper showing through the crayon, plus grain, friction and scuffs. Two to four colours come from the photo, set on warm off-white paper as soft natural tones such as pale blue, grass green, ochre and sage, with a single brighter spot of orange, coral, warm red or yellow. The subject sits like a small stamp in wide empty space, with a few words or a short phrase in any language.
-- **Keywords:** Crayon and oil pastel · Paper-gap grain · Rough broken lines · Naive shapes · One bright accent · Picture-book whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
